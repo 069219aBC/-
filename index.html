@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数独游戏 - 王梓明</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 数独游戏</h1>
+            <div class="game-info">
+                <div class="timer">
+                    <span>⏱️ 时间: </span>
+                    <span id="timer">00:00</span>
+                </div>
+                <div class="difficulty">
+                    <label for="difficulty">🎮 难度: </label>
+                    <select id="difficulty">
+                        <option value="easy">🌟 简单</option>
+                        <option value="medium" selected>🎯 中等</option>
+                        <option value="hard">🔥 困难</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="sudoku-container">
+                <div id="sudoku-board" class="sudoku-board"></div>
+                <div class="controls">
+                    <button id="new-game" class="btn btn-primary">🔄 新游戏</button>
+                    <button id="check-solution" class="btn btn-secondary">✅ 检查答案</button>
+                    <button id="solve-puzzle" class="btn btn-secondary">💡 显示答案</button>
+                    <button id="reset-game" class="btn btn-warning">🔄 重置</button>
+                </div>
+            </div>
+
+            <div class="number-pad">
+                <div class="numbers">
+                    <button class="number-btn" data-number="1">1</button>
+                    <button class="number-btn" data-number="2">2</button>
+                    <button class="number-btn" data-number="3">3</button>
+                    <button class="number-btn" data-number="4">4</button>
+                    <button class="number-btn" data-number="5">5</button>
+                    <button class="number-btn" data-number="6">6</button>
+                    <button class="number-btn" data-number="7">7</button>
+                    <button class="number-btn" data-number="8">8</button>
+                    <button class="number-btn" data-number="9">9</button>
+                    <button class="number-btn clear" data-number="0">🗑️ 清除</button>
+                </div>
+            </div>
+        </main>
+
+        <div id="message" class="message"></div>
+        
+        <footer class="developer-info">
+            <div class="developer-card">
+                <div class="developer-avatar">👨‍💻</div>
+                <div class="developer-details">
+                    <h3>开发者：王梓明</h3>
+                    <p>热爱编程的软件工程师</p>
+                    <div class="skills">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">算法</span>
+                        <span class="skill-tag">游戏开发</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
